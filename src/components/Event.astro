@@ -17,7 +17,7 @@ let { date, info, address, tickets } = Astro.props;
   >
     <p style="white-space: pre-line;" class="text-left">{info}</p>
 
-    {address && <p class="text-left">{address}</p>}
+    {address && <p class="whitespace-pre-line text-left">{address}</p>}
     {
       tickets && (
         <a
